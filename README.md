@@ -10,6 +10,41 @@ Aethos moves beyond simple chatbots into **Agentic Orchestration**. It treats do
 
 ## 🏗️ Architectural Pillars
 
+### Agentic Orchestration Flow
+```mermaid
+graph TD
+    subgraph "Source Systems"
+        S1[SQL DB]
+        S2[NoSQL Doc]
+        S3[Knowledge Base]
+    end
+
+    subgraph "Medallion Data Fabric"
+        B[Bronze: Unified Landing]
+        Si[Silver: Integrity & Audit]
+        G[Gold: Strategic Features]
+    end
+
+    subgraph "AI Intelligence Layer (MCP)"
+        Server[Aethos MCP Server]
+        Tools[Banking Tools]
+        Resources[Fabric Resources]
+        Prompts[Agent Personas]
+    end
+
+    subgraph "Autonomous Agents (Skills)"
+        A1[IPO Architect]
+        A2[Risk Auditor]
+        A3[Deal Strategist]
+    end
+
+    S1 & S2 & S3 --> B
+    B --> Si --> G
+    G <--> Server
+    Server --> Tools & Resources & Prompts
+    Tools & Resources & Prompts <--> A1 & A2 & A3
+```
+
 ### 1. Model Context Protocol (MCP) Integration
 Aethos is a native implementation of the **MCP 1.0 standard**:
 - **Resources:** Data fabrics (SQL, NoSQL, Semantic) addressable via `aethos://fabric/` URIs.
