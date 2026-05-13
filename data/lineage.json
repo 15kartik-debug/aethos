@@ -1,0 +1,74 @@
+[
+  {
+    "timestamp": "2026-05-05T11:36:51.079648",
+    "step": "Raw_to_Bronze",
+    "source": "client_pipeline.csv",
+    "destination": "bronze/clients_raw.json",
+    "status": "SUCCESS",
+    "orchestrator": "Kartik Chawda"
+  },
+  {
+    "timestamp": "2026-05-05T11:36:51.091187",
+    "step": "Bronze_to_Silver",
+    "source": "bronze/clients_raw.json",
+    "destination": "silver/clients_clean.json",
+    "status": "SUCCESS",
+    "orchestrator": "Kartik Chawda"
+  },
+  {
+    "timestamp": "2026-05-05T11:36:51.105729",
+    "step": "Silver_to_Gold",
+    "source": "silver/clients_clean.json",
+    "destination": "gold/ipo_deal_profiles.json",
+    "status": "SUCCESS",
+    "orchestrator": "Kartik Chawda"
+  },
+  {
+    "timestamp": "2026-05-13T20:16:46.518802",
+    "step": "Raw_to_Bronze",
+    "source": "client_pipeline.csv",
+    "destination": "bronze/clients_raw.json",
+    "status": "SUCCESS",
+    "orchestrator": "Kartik Chawda"
+  },
+  {
+    "timestamp": "2026-05-13T20:16:46.534929",
+    "step": "Bronze_to_Silver",
+    "source": "bronze/clients_raw.json",
+    "destination": "silver/clients_clean.json",
+    "status": "SUCCESS",
+    "orchestrator": "Kartik Chawda"
+  },
+  {
+    "timestamp": "2026-05-13T20:16:46.550579",
+    "step": "Silver_to_Gold",
+    "source": "silver/clients_clean.json",
+    "destination": "gold/ipo_deal_profiles.json",
+    "status": "SUCCESS",
+    "orchestrator": "Kartik Chawda"
+  },
+  {
+    "timestamp": "2026-05-13T21:11:39.618133",
+    "step": "MultiSource_Extraction",
+    "source": "SQL/NoSQL/KB/XML",
+    "destination": "bronze/unified_raw_zone",
+    "status": "SUCCESS",
+    "orchestrator": "Kartik Chawda"
+  },
+  {
+    "timestamp": "2026-05-13T21:11:39.632270",
+    "step": "Bronze_to_Silver",
+    "source": "bronze/clients_raw.json",
+    "destination": "silver/clients_clean.json",
+    "status": "SUCCESS",
+    "orchestrator": "Kartik Chawda"
+  },
+  {
+    "timestamp": "2026-05-13T21:11:39.648836",
+    "step": "Silver_to_Gold",
+    "source": "silver/clients_clean.json",
+    "destination": "gold/ipo_deal_profiles.json",
+    "status": "SUCCESS",
+    "orchestrator": "Kartik Chawda"
+  }
+]

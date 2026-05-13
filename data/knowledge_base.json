@@ -1,0 +1,4 @@
+[
+    {"id": "KB001", "title": "Invoicing Policy", "content": "All invoices for Aethos Core must be settled within 30 days. Late fees of 2% apply after 45 days."},
+    {"id": "KB002", "title": "Hardware Support", "category": "Hardware", "content": "Aethos Edge hardware has a 2-year warranty covering manufacturing defects."}
+]

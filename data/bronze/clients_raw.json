@@ -1,0 +1,29 @@
+[
+  {
+    "company_name": "QuantumScale",
+    "sector": "Technology",
+    "annual_revenue": "150",
+    "ebitda": "25",
+    "lead_banker": "Mark Stevens",
+    "onboarding_status": "COMPLETED",
+    "deal_stage": "DUE_DILIGENCE"
+  },
+  {
+    "company_name": "BioTrust Pharma",
+    "sector": "Healthcare",
+    "annual_revenue": "450",
+    "ebitda": "110",
+    "lead_banker": "Sarah Chen",
+    "onboarding_status": "COMPLETED",
+    "deal_stage": "FILING_PREP"
+  },
+  {
+    "company_name": "GreenNode Energy",
+    "sector": "Energy",
+    "annual_revenue": "85",
+    "ebitda": "12",
+    "lead_banker": "Michael Ross",
+    "onboarding_status": "PENDING",
+    "deal_stage": "PROSPECTING"
+  }
+]

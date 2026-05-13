@@ -1,0 +1,20 @@
+<catalog>
+    <item id="P001">
+        <name>Aethos Core</name>
+        <category>Software</category>
+        <msrp>5000</msrp>
+        <stock_count>100</stock_count>
+    </item>
+    <item id="P002">
+        <name>Aethos Edge</name>
+        <category>Hardware</category>
+        <msrp>1200</msrp>
+        <stock_count>45</stock_count>
+    </item>
+    <item id="P003">
+        <name>Cloud Connector</name>
+        <category>Service</category>
+        <msrp>300</msrp>
+        <stock_count>1000</stock_count>
+    </item>
+</catalog>

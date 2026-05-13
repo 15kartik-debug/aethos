@@ -1,0 +1,30 @@
+[
+  {
+    "timestamp": "2026-05-04T10:00:00Z",
+    "user_id": "U123",
+    "product_id": "P001",
+    "status": "denied",
+    "transaction_id": "T001"
+  },
+  {
+    "timestamp": "2026-05-04T11:30:00Z",
+    "user_id": "U456",
+    "product_id": "P002",
+    "status": "success",
+    "transaction_id": "T002"
+  },
+  {
+    "timestamp": "2026-05-04T12:00:00Z",
+    "user_id": "U123",
+    "product_id": "P001",
+    "status": "denied",
+    "transaction_id": "T003"
+  },
+  {
+    "timestamp": "2026-05-05T08:00:00Z",
+    "user_id": "U789",
+    "product_id": "P003",
+    "status": "success",
+    "transaction_id": "T004"
+  }
+]

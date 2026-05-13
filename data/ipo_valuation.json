@@ -1,0 +1,12 @@
+[
+  {
+    "company": "QuantumScale",
+    "target_valuation": 2500,
+    "listing": "NASDAQ"
+  },
+  {
+    "company": "BioTrust Pharma",
+    "target_valuation": 1800,
+    "listing": "NYSE"
+  }
+]

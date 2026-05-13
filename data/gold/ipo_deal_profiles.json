@@ -1,0 +1,23 @@
+[
+  {
+    "company": "QuantumScale",
+    "sector": "Technology",
+    "margin_rating": "STANDARD",
+    "deal_intensity": "NORMAL",
+    "processed_at": "2026-05-13"
+  },
+  {
+    "company": "BioTrust Pharma",
+    "sector": "Healthcare",
+    "margin_rating": "STANDARD",
+    "deal_intensity": "HIGH",
+    "processed_at": "2026-05-13"
+  },
+  {
+    "company": "GreenNode Energy",
+    "sector": "Energy",
+    "margin_rating": "STANDARD",
+    "deal_intensity": "NORMAL",
+    "processed_at": "2026-05-13"
+  }
+]

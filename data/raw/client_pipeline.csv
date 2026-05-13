@@ -1,0 +1,4 @@
+company_name,sector,annual_revenue,ebitda,lead_banker,onboarding_status,deal_stage
+"QuantumScale",Technology,150,25,"Mark Stevens",COMPLETED,DUE_DILIGENCE
+"BioTrust Pharma",Healthcare,450,110,"Sarah Chen",COMPLETED,FILING_PREP
+"GreenNode Energy",Energy,85,12,"Michael Ross",PENDING,PROSPECTING

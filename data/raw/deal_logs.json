@@ -1,0 +1,5 @@
+[
+    {"timestamp": "2026-05-01T10:00:00Z", "company": "QuantumScale", "activity": "S-1_DRAFT_REVIEW", "status": "FLAGGED_INCOMPLETE_FINANCIALS", "banker": "Associate_Lee"},
+    {"timestamp": "2026-05-03T14:00:00Z", "company": "BioTrust Pharma", "activity": "REGULATORY_KYC_CHECK", "status": "PASSED", "banker": "VP_Patel"},
+    {"timestamp": "2026-05-04T09:00:00Z", "company": "QuantumScale", "activity": "LEGAL_DUE_DILIGENCE", "status": "PENDING_SIGNATURE", "banker": "MD_Stevens"}
+]

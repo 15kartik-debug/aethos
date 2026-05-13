@@ -1,0 +1,23 @@
+[
+  {
+    "id": "P001",
+    "name": "Aethos Core",
+    "category": "Software",
+    "price": 5000,
+    "stock": 100
+  },
+  {
+    "id": "P002",
+    "name": "Aethos Edge",
+    "category": "Hardware",
+    "price": 1200,
+    "stock": 45
+  },
+  {
+    "id": "P003",
+    "name": "Cloud Connector",
+    "category": "Service",
+    "price": 300,
+    "stock": 1000
+  }
+]

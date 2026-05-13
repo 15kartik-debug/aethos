@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aethos: Strategic Intelligence Framework</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333; max-width: 1000px; margin: 0 auto; padding: 40px; background-color: #f4f7f6; }
+        .container { background: white; padding: 50px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        h1 { color: #1a2a6c; border-bottom: 3px solid #f2a343; padding-bottom: 15px; font-size: 2.5em; }
+        h2 { color: #1a2a6c; margin-top: 40px; border-left: 5px solid #f2a343; padding-left: 15px; }
+        h3 { color: #16a085; }
+        .author { font-style: italic; color: #7f8c8d; margin-bottom: 50px; font-size: 1.1em; }
+        pre { background: #2c3e50; color: #ecf0f1; padding: 20px; border-radius: 10px; overflow-x: auto; font-size: 0.9em; }
+        .intelligence-card { background: #fff; border: 1px solid #e1e8ed; border-radius: 10px; padding: 20px; margin: 20px 0; }
+        .tag { display: inline-block; background: #1a2a6c; color: white; padding: 3px 10px; border-radius: 20px; font-size: 0.8em; margin-bottom: 10px; }
+        table { width: 100%; border-collapse: collapse; margin: 30px 0; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #34495e; color: white; }
+        
+        /* Diagram Styling */
+        .diagram-container {
+            text-align: center;
+            margin: 40px 0;
+            padding: 20px;
+            background: #fff;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+        }
+        .node { stroke: #34495e; stroke-width: 2; fill: #ecf0f1; }
+        .node-primary { fill: #1a2a6c; stroke: #1a2a6c; }
+        .node-accent { fill: #f2a343; stroke: #e67e22; }
+        .label { font-family: 'Segoe UI', sans-serif; font-size: 12px; font-weight: bold; }
+        .label-white { fill: white; }
+        .arrow { stroke: #7f8c8d; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Aethos: Strategic Intelligence Fabric</h1>
+        <div class="author">Created by Kartik Chawda</div>
+
+        <section id="vision">
+            <h2>1. Strategic AI-Driven Vision</h2>
+            <p>Aethos is an <strong>Autonomous Intelligence Fabric</strong> built on the Model Context Protocol (MCP). It is a domain-agnostic blueprint designed to orchestrate complex <strong>Enterprise Lifecycles</strong> (Supply Chain, Financial Sprints, Engineering Ops) by enabling <strong>Autonomous Agents</strong> to interact directly with a multi-tier Medallion Data Fabric.</p>
+        </section>
+
+        <section id="architecture">
+            <h2>2. Agentic Orchestration Architecture</h2>
+            <div class="diagram-container">
+                <svg width="900" height="550" viewBox="0 0 900 550">
+                    <defs>
+                        <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+                            <polygon points="0 0, 10 3.5, 0 7" fill="#7f8c8d" />
+                        </marker>
+                    </defs>
+
+                    <!-- Raw Sources -->
+                    <rect x="10" y="20" width="80" height="40" rx="5" class="node" style="fill: #ecf0f1; stroke-dasharray: 2;" />
+                    <text x="50" y="45" text-anchor="middle" class="label" style="font-size: 10px;">SQL (DB)</text>
+                    <rect x="10" y="70" width="80" height="40" rx="5" class="node" style="fill: #ecf0f1; stroke-dasharray: 2;" />
+                    <text x="50" y="95" text-anchor="middle" class="label" style="font-size: 10px;">NoSQL (Doc)</text>
+                    <rect x="10" y="120" width="80" height="40" rx="5" class="node" style="fill: #ecf0f1; stroke-dasharray: 2;" />
+                    <text x="50" y="145" text-anchor="middle" class="label" style="font-size: 10px;">Knowledge</text>
+
+                    <!-- Medallion Tiers -->
+                    <rect x="180" y="120" width="120" height="80" rx="10" class="node-primary" />
+                    <text x="240" y="160" text-anchor="middle" class="label label-white">BRONZE</text>
+                    <rect x="340" y="120" width="120" height="80" rx="10" class="node-primary" />
+                    <text x="400" y="160" text-anchor="middle" class="label label-white">SILVER</text>
+                    <rect x="500" y="120" width="120" height="80" rx="10" class="node-primary" />
+                    <text x="560" y="160" text-anchor="middle" class="label label-white">GOLD</text>
+
+                    <!-- MCP Server (The Gateway) -->
+                    <rect x="340" y="250" width="460" height="60" rx="10" style="fill: #16a085; stroke: #1abc9c; stroke-width: 3;" />
+                    <text x="570" y="285" text-anchor="middle" class="label label-white" style="font-size: 16px;">MODEL CONTEXT PROTOCOL (MCP) GATEWAY</text>
+
+                    <!-- Intelligence Tier (Agents) -->
+                    <rect x="200" y="380" width="120" height="100" rx="15" class="node-accent" />
+                    <text x="260" y="420" text-anchor="middle" class="label label-white">IPO ARCHITECT</text>
+                    <text x="260" y="440" text-anchor="middle" class="label label-white" style="font-size: 9px;">(Orchestrator)</text>
+
+                    <rect x="400" y="380" width="120" height="100" rx="15" class="node-accent" />
+                    <text x="460" y="420" text-anchor="middle" class="label label-white">RISK AUDITOR</text>
+                    <text x="460" y="440" text-anchor="middle" class="label label-white" style="font-size: 9px;">(Compliance)</text>
+
+                    <rect x="600" y="380" width="120" height="100" rx="15" class="node-accent" />
+                    <text x="660" y="420" text-anchor="middle" class="label label-white">DEAL STRATEGIST</text>
+                    <text x="660" y="440" text-anchor="middle" class="label label-white" style="font-size: 9px;">(Valuation)</text>
+
+                    <!-- Connectors -->
+                    <path d="M90 40 L180 140" class="arrow" />
+                    <path d="M90 90 L180 145" class="arrow" />
+                    <path d="M90 140 L180 150" class="arrow" />
+                    <path d="M300 160 L340 160" class="arrow" />
+                    <path d="M460 160 L500 160" class="arrow" />
+                    
+                    <!-- Protocol Hooks -->
+                    <path d="M240 200 L340 280" class="arrow" style="stroke-dasharray: 4;" />
+                    <path d="M400 200 L400 250" class="arrow" style="stroke-dasharray: 4;" />
+                    <path d="M560 200 L560 250" class="arrow" style="stroke-dasharray: 4;" />
+                    
+                    <path d="M400 310 L260 380" class="arrow" />
+                    <path d="M460 310 L460 380" class="arrow" />
+                    <path d="M520 310 L660 380" class="arrow" />
+
+                    <text x="130" y="80" class="label" style="font-size: 9px; fill: #7f8c8d;">Extract</text>
+                    <text x="310" y="240" class="label" style="font-size: 9px; fill: #16a085;">Resources</text>
+                    <text x="570" y="350" class="label" style="font-size: 9px; fill: #16a085;">Tools / Prompts</text>
+                </svg>
+                <p style="font-size: 0.9em; color: #7f8c8d;"><em>Figure 1: AI-Driven Agentic Orchestration via Model Context Protocol (MCP)</em></p>
+            </div>
+        </section>
+
+        <section id="ai-driven">
+            <h2>3. The Beauty of Agentic Intelligence</h2>
+            <div class="intelligence-card">
+                <h3>Autonomous Skills (Personas)</h3>
+                <p>Aethos isn't just code; it's a library of <strong>Skills</strong>. These are domain-specific AI personas (defined in Markdown) that "come alive" when hooked into the MCP server. An architect can swap out a <em>Conservative Auditor</em> for an <em>Aggressive Strategist</em> by simply updating a prompt.</p>
+            </div>
+
+            <div class="intelligence-card">
+                <h3>Protocol-First Design (MCP)</h3>
+                <p>By building from scratch on <strong>MCP</strong>, Aethos exposes everything—data tiers as <em>Resources</em>, expertise as <em>Prompts</em>, and logic as <em>Tools</em>. This makes the framework natively discoverable by any modern LLM (Claude, GPT-4), creating a zero-friction "Deal-Room" for bankers.</p>
+            </div>
+
+            <div class="intelligence-card">
+                <h3>Semantic Data Fabric</h3>
+                <p>The <strong>Medallion Tiers</strong> are exposed as URI-addressable resources (<code>aethos://fabric/gold</code>). AI Agents don't just "query" data; they "read" the state of the fabric, maintaining context across long-running IPO sprints.</p>
+            </div>
+        </section>
+
+        <section id="source-systems">
+            <h2>3. Supported Source Systems</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>System Type</th>
+                        <th>Banking Domain</th>
+                        <th>Extraction Strategy</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>SQL (Relational)</strong></td>
+                        <td>Client Pipeline, Trade Blotters</td>
+                        <td>Structured Query / JDBC Adapter</td>
+                    </tr>
+                    <tr>
+                        <td><strong>NoSQL (Document)</strong></td>
+                        <td>Deal Activity Logs, Audit Trails</td>
+                        <td>JSON/BSON Document Streaming</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Knowledge Base</strong></td>
+                        <td>Regulatory Policy, S-1 Guidelines</td>
+                        <td>Semantic Search / Vector Retrieval</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Legacy (XML/CSV)</strong></td>
+                        <td>Product Specs, Sales Dumps</td>
+                        <td>Schema-validated Parsers</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="data-engineering">
+            <h2>4. Advanced Data Engineering Standards</h2>
+            <div class="intelligence-card">
+                <h3>Data Integrity & Validation</h3>
+                <p>The <strong>Silver Tier</strong> implements rigorous integrity checks. Every record is audited for schema completeness and business constraints (e.g., non-negative revenue) before being promoted.</p>
+            </div>
+
+            <div class="intelligence-card">
+                <h3>End-to-End Data Lineage</h3>
+                <p>Aethos maintains a complete <strong>Lineage Manifest</strong> (<code>lineage.json</code>), tracking every data movement from diverse <strong>Source Systems</strong> through the transformation tiers, ensuring absolute auditability for regulatory compliance.</p>
+            </div>
+
+            <div class="intelligence-card">
+                <h3>Medallion Architecture</h3>
+                <ul>
+                    <li><strong>Bronze:</strong> Raw, immutable landing zone for heterogeneous banking data.</li>
+                    <li><strong>Silver:</strong> Normalized, cleaned, and validated enterprise records.</li>
+                    <li><strong>Gold:</strong> Business-ready aggregates and strategic feature-engineered profiles.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="intelligence">
+            <h2>5. Deep Strategic Intelligence Modules</h2>
+            <div class="intelligence-card">
+                <span class="tag">Structural</span>
+                <h3>Deal Complexity Scoring</h3>
+                <p>A multi-factor index calculating deal risk based on <strong>Sector Weighting</strong>, <strong>Revenue Volume</strong>, and <strong>Legal Flag Frequency</strong>.</p>
+            </div>
+            <div class="intelligence-card">
+                <span class="tag">Strategic</span>
+                <h3>Valuation Delta Check</h3>
+                <p>Analyzes target valuation against revenue to calculate industry-standard multipliers (e.g., >12x revenue flagged as "ABOVE_AVERAGE").</p>
+            </div>
+            <div class="intelligence-card">
+                <span class="tag">Resource</span>
+                <h3>Banker Resource Load</h3>
+                <p>Monitors deal distribution across Managing Directors and Associates to prevent burnout and ensure deal quality.</p>
+            </div>
+            <div class="intelligence-card">
+                <span class="tag">Integrity</span>
+                <h3>Automated Lineage Audit</h3>
+                <p>A specialized tool that exposes the processing history of every data point, allowing for "Point-in-Time" forensic analysis of the deal pipeline.</p>
+            </div>
+        </section>
+
+        <section id="walkthrough">
+            <h2>6. End-to-End Execution Walkthrough</h2>
+            <p>Tracing the <strong>Strategic Complexity Score</strong> for the QuantumScale deal:</p>
+            <ol>
+                <li><strong>Ingestion:</strong> <code>ingestion_pipeline.py</code> extracts data from diverse <strong>Source Systems</strong>: Revenue ($150M) from SQL, legal logs from NoSQL, and policies from the Knowledge Base.</li>
+                <li><strong>Validation:</strong> The <strong>Silver Tier</strong> verifies the revenue is numeric and positive.</li>
+                <li><strong>Enrichment:</strong> The <strong>Gold Tier</strong> calculates a high margin rating based on EBITDA ratios.</li>
+                <li><strong>Intelligence:</strong> The <strong>Data Fabric</strong> assigns a complexity score of 40 (Moderate Risk) based on the Technology sector and current log flags.</li>
+                <li><strong>Reporting:</strong> The <strong>Oracle Dashboard</strong> renders this index into a C-level comparative bar chart.</li>
+            </ol>
+        </section>
+
+        <section id="execution">
+            <h2>7. Strategic Orchestration</h2>
+            <pre>python execution_engine.py</pre>
+            <p>Triggers the global audit across Lineage, Complexity, and Gold tier intelligence.</p>
+        </section>
+
+        <section id="conclusion">
+            <h2>8. Conclusion</h2>
+            <p>Aethos is a masterclass in modern data engineering and strategic orchestration. Created by Kartik Chawda.</p>
+        </section>
+    </div>
+</body>
+</html>

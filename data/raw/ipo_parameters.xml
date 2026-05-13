@@ -1,0 +1,14 @@
+<ipo_catalog>
+    <deal id="QuantumScale">
+        <target_valuation>2500</target_valuation>
+        <shares_to_issue>50000000</shares_to_issue>
+        <listing_exchange>NASDAQ</listing_exchange>
+        <industry_pe_ratio>45.5</industry_pe_ratio>
+    </deal>
+    <deal id="BioTrust Pharma">
+        <target_valuation>1800</target_valuation>
+        <shares_to_issue>30000000</shares_to_issue>
+        <listing_exchange>NYSE</listing_exchange>
+        <industry_pe_ratio>18.2</industry_pe_ratio>
+    </deal>
+</ipo_catalog>
