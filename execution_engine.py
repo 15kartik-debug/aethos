@@ -71,6 +71,11 @@ def main():
     valuation_report = run_mcp_tool("generate_oracle_report", {"data_type": "valuation_pipeline"})
     print(f"\nValuation Pipeline: {valuation_report}")
 
+    # 7. Scenario 1: S-1 Filing Readiness
+    print("\n[Phase 7] Scenario 1 Execution: S-1 Filing Readiness Sprint...")
+    from scenario_1_s1_readiness import main as run_scenario_1
+    run_scenario_1()
+
     print("\n" + "="*80)
     print(" DEEP AUDIT COMPLETE: Aethos Medallion Fabric Validated")
     print("="*80)

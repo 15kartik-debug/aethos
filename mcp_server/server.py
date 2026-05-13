@@ -80,6 +80,7 @@ class AethosServer:
             {"name": "calculate_deal_complexity", "description": "Performs multi-factor scoring to determine deal risk and complexity.", "inputSchema": {"type": "object"}},
             {"name": "get_strategic_valuation_matrix", "description": "Fetches business-engineered deal profiles from the Gold tier.", "inputSchema": {"type": "object"}},
             {"name": "audit_filing_readiness", "description": "Checks deal status and legal logs for IPO filing readiness.", "inputSchema": {"type": "object"}},
+            {"name": "search_kb", "description": "Searches the banking policy knowledge base.", "inputSchema": {"type": "object", "properties": {"query": {"type": "string"}}}},
             {"name": "valuation_delta_check", "description": "Analyzes revenue vs. market valuation targets for deal feasibility.", "inputSchema": {"type": "object"}},
             {"name": "banker_resource_load", "description": "Monitors deal distribution across Managing Directors and Associates.", "inputSchema": {"type": "object"}},
             {"name": "generate_oracle_report", "description": "Generates strategic IPO charts.", "inputSchema": {"type": "object", "properties": {"data_type": {"type": "string"}}}}
@@ -94,6 +95,8 @@ class AethosServer:
             return {"content": [{"type": "text", "text": json.dumps(self.fabric.strategic_valuation_matrix(), indent=2)}]}
         elif name == "audit_filing_readiness":
             return {"content": [{"type": "text", "text": json.dumps(self.fabric.audit_filing_readiness(), indent=2)}]}
+        elif name == "search_kb":
+            return {"content": [{"type": "text", "text": json.dumps(self.fabric.search_kb(args.get("query", "")), indent=2)}]}
         elif name == "valuation_delta_check":
             return {"content": [{"type": "text", "text": json.dumps(self.fabric.valuation_delta_check(), indent=2)}]}
         elif name == "banker_resource_load":

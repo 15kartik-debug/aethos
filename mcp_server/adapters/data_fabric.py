@@ -18,24 +18,40 @@ class DataFabric:
         return json.load(open(path, 'r')) if os.path.exists(path) else []
 
     def audit_filing_readiness(self):
-        """[Structural Tier] Checks deal logs and client status."""
+        """[Structural Tier] Checks deal logs and client status with granular blocker detection."""
         clients = self._read_json("clients_clean.json", subdir="silver")
         logs = self._read_json("deal_logs.json", subdir="raw")
         
         readiness = []
         for client in clients:
             client_logs = [l for l in logs if l["company"] == client["company_name"]]
-            flags = [l for l in client_logs if "FLAGGED" in l["status"]]
             
-            status = "READY_FOR_FILING" if not flags and client["deal_stage"] == "FILING_PREP" else "DUE_DILIGENCE_REQUIRED"
-            if flags: status = "CRITICAL_BLOCKER"
+            # Granular Blocker Detection
+            blockers = []
+            for log in client_logs:
+                if "INCOMPLETE_FINANCIALS" in log["status"]:
+                    blockers.append("FINANCIAL_BLOCKER_IDENTIFIED")
+                if "PENDING_SIGNATURE" in log["status"] and "LEGAL" in log["activity"]:
+                    blockers.append("LEGAL_BLOCKER_IDENTIFIED")
+                if "FAILED" in log["status"] or "REJECTED" in log["status"]:
+                    blockers.append("CRITICAL_BLOCKER_IDENTIFIED")
+            
+            status = "READY_FOR_FILING" if not blockers and client.get("deal_stage") == "FILING_PREP" else "DUE_DILIGENCE_REQUIRED"
+            if blockers: status = "CRITICAL_BLOCKER"
             
             readiness.append({
                 "company": client["company_name"],
                 "readiness_status": status,
-                "audit_timestamp": "2026-05-05"
+                "blockers": blockers,
+                "audit_timestamp": "2026-05-13"
             })
         return readiness
+
+    def search_kb(self, query):
+        """[Knowledge Tier] Searches the banking policy knowledge base."""
+        kb = self._read_json("knowledge_base.json")
+        results = [entry for entry in kb if query.lower() in entry["title"].lower() or query.lower() in entry["content"].lower()]
+        return results
 
     def get_data_lineage(self):
         """[Integrity Tier] Returns the end-to-end data processing lineage."""

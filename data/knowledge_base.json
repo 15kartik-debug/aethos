@@ -1,4 +1,5 @@
 [
     {"id": "KB001", "title": "Invoicing Policy", "content": "All invoices for Aethos Core must be settled within 30 days. Late fees of 2% apply after 45 days."},
-    {"id": "KB002", "title": "Hardware Support", "category": "Hardware", "content": "Aethos Edge hardware has a 2-year warranty covering manufacturing defects."}
+    {"id": "KB002", "title": "Hardware Support", "category": "Hardware", "content": "Aethos Edge hardware has a 2-year warranty covering manufacturing defects."},
+    {"id": "KB003", "title": "Filing Policy", "category": "Legal", "content": "S-1 Filing Readiness requires 3 years of audited financials, a signed Underwriting Agreement, and a finalized 'Use of Proceeds' section. CRITICAL_BLOCKER_IDENTIFIED status occurs if KYC is incomplete or if there is an 'Incomplete Financials' flag. Remediation: Resolve all flags in the Deal Logs and ensure MD signature on the final draft."}
 ]

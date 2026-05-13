@@ -19,7 +19,33 @@ class IngestionPipeline:
         self.bronze_dir = os.path.join(base_dir, "bronze")
         self.silver_dir = os.path.join(base_dir, "silver")
         self.gold_dir = os.path.join(base_dir, "gold")
+        self.stream_dir = os.path.join(base_dir, "streaming")
         self.lineage_file = os.path.join(base_dir, "lineage.json")
+        if not os.path.exists(self.stream_dir): os.makedirs(self.stream_dir)
+
+    def stream_data(self, batch_data):
+        """[Streaming Tier] Processes incoming data batches in real-time."""
+        print(f">> Streaming Batch: {len(batch_data)} records received.")
+        # Mirror to Bronze
+        with open(os.path.join(self.bronze_dir, "stream_raw.json"), 'a') as f:
+            for record in batch_data:
+                f.write(json.dumps(record) + "\n")
+        
+        # Clean to Silver
+        cleaned = self.validate_integrity(batch_data, ["company_name", "annual_revenue", "ebitda"])
+        if cleaned:
+            # Append to existing clean data
+            existing = []
+            if os.path.exists(os.path.join(self.silver_dir, "clients_clean.json")):
+                with open(os.path.join(self.silver_dir, "clients_clean.json"), 'r') as f:
+                    existing = json.load(f)
+            
+            existing.extend(cleaned)
+            with open(os.path.join(self.silver_dir, "clients_clean.json"), 'w') as f:
+                json.dump(existing, f, indent=2)
+            
+            self._record_lineage("RealTime_Streaming", "In-Memory/Stream", "silver/clients_clean.json", "SUCCESS")
+        return len(cleaned)
 
     def _record_lineage(self, step, source, destination, status):
         lineage = []
@@ -127,5 +153,21 @@ class IngestionPipeline:
         print(" PIPELINE COMPLETE: Unified Data Fabric Ready")
         print("="*50 + "\n")
 
+    def simulate_realtime_ingestion(self):
+        """[Simulation] Simulates real-time data influx."""
+        print("\n" + "~"*50)
+        print(" AETHOS REAL-TIME STREAMING SIMULATOR")
+        print("~"*50)
+        
+        mock_stream = [
+            {"company_name": "StreamCorp", "annual_revenue": "500", "ebitda": "150", "sector": "Technology", "deal_stage": "FILING_PREP"},
+            {"company_name": "CloudNine", "annual_revenue": "200", "ebitda": "40", "sector": "SaaS", "deal_stage": "DUE_DILIGENCE"}
+        ]
+        
+        self.stream_data(mock_stream)
+        print("~"*50 + "\n")
+
 if __name__ == "__main__":
-    IngestionPipeline().run_pipeline()
+    pipeline = IngestionPipeline()
+    pipeline.run_pipeline()
+    pipeline.simulate_realtime_ingestion()

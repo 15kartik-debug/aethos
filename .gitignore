@@ -22,11 +22,12 @@ wheels/
 *.egg
 
 # Data/Output
-aethos/data/bronze/*.json
-aethos/data/silver/*.json
-aethos/data/gold/*.json
-aethos/data/lineage.json
-aethos/data/clients.json
+data/bronze/*.json
+data/silver/*.json
+data/gold/*.json
+data/lineage.json
+data/clients.json
+data/streaming/
 
 # Logs
 *.log
