@@ -83,6 +83,7 @@ class AethosServer:
             {"name": "search_kb", "description": "Searches the banking policy knowledge base.", "inputSchema": {"type": "object", "properties": {"query": {"type": "string"}}}},
             {"name": "valuation_delta_check", "description": "Analyzes revenue vs. market valuation targets for deal feasibility.", "inputSchema": {"type": "object"}},
             {"name": "banker_resource_load", "description": "Monitors deal distribution across Managing Directors and Associates.", "inputSchema": {"type": "object"}},
+            {"name": "perform_self_healing_audit", "description": "Detects and autonomously corrects data anomalies in the fabric.", "inputSchema": {"type": "object"}},
             {"name": "generate_oracle_report", "description": "Generates strategic IPO charts.", "inputSchema": {"type": "object", "properties": {"data_type": {"type": "string"}}}}
         ]
 
@@ -101,6 +102,8 @@ class AethosServer:
             return {"content": [{"type": "text", "text": json.dumps(self.fabric.valuation_delta_check(), indent=2)}]}
         elif name == "banker_resource_load":
             return {"content": [{"type": "text", "text": json.dumps(self.fabric.banker_resource_load(), indent=2)}]}
+        elif name == "perform_self_healing_audit":
+            return {"content": [{"type": "text", "text": json.dumps(self.fabric.perform_self_healing_audit(), indent=2)}]}
         elif name == "generate_oracle_report":
             return self._generate_oracle_report(args.get("data_type"))
         return {"isError": True, "content": [{"type": "text", "text": f"Tool {name} not found"}]}

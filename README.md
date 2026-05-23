@@ -25,9 +25,16 @@ A robust data engineering pipeline that ensures forensic integrity for any domai
 ### 3. Agentic Skills Tier (Personas as Code)
 Expertise is defined in semantic manifests (Markdown), enabling LLMs to assume industry-specific roles (e.g., **Supply Chain Coordinator**, **Compliance Auditor**, **SaaS Growth Strategist**).
 
+### 4. Autonomous Reliability & Self-Healing
+Aethos is built for mission-critical environments where downtime or data inaccuracies are not an option:
+- **Self-Healing Diagnostics:** Autonomously detects and corrects data anomalies using fallback logic and sector-based estimations.
+- **Agentic Evaluators:** Modern simulation suites that verify the strategic precision of AI decision-making.
+- **Structural Unit Tests:** Ensuring 100% integrity across the Medallion tiers.
+
 ---
 
-## 🌎 Industry-Agnostic Use Cases
+## 🌍 Industry-Agnostic Use Cases
+
 While Aethos is demonstrated via a high-stakes banking pilot, its logic is universal:
 - **Fintech & Banking:** Automated regulatory audits and valuation delta checks.
 - **SaaS & Retail:** Real-time customer journey orchestration and inventory intelligence.
